@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rida Rana | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <h1>Rida Fatimah Rana</h1>
+   
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- About Section -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello! I'm Rida, a Computer Science student passionate about software development, AI, and building creative digital projects. I enjoy learning new technologies and solving problems through code. I love combining creativity with logic to make things both beautiful and functional.</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card-container">
+    <div class="card gradient1">Python</div>
+    <div class="card gradient2">C++</div>
+    <div class="card gradient3">Flutter</div>
+    <div class="card gradient4">HTML, CSS & JS</div>
+    <div class="card gradient5">Machine Learning</div>
+    <div class="card gradient6">Deep Learning</div>
+    <div class="card gradient7">Data Science</div>
+    <div class="card gradient8">AI </div>
+    <div class="card gradient9">SQL & Databases</div>
+    <div class="card gradient10">Computer Vision</div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <h3>Concept Drift Detection System</h3>
+      <p>Cloud-based system to detect changes in streaming data and maintain ML model accuracy.</p>
+      <p><strong>Tech:</strong> Python, Cloud Computing, ML</p>
+     
+    </div>
+
+    <div class="project-card">
+        <h3>Texture Classification using GLCM</h3>
+        <p>Computer vision project for classifying textures using image processing.</p>
+        <p><strong>Tech:</strong> Python, CV</p>
+        
+    </div>
+    
+
+    <div class="project-card">
+        <h3>Spam Email Detection</h3>
+        <p>Machine learning project to classify spam emails.</p>
+        <p><strong>Tech:</strong> Python, TF-IDF</p>
+        
+    </div>
+    
+    <div class="project-card">
+      <h3>E-commerce Product Inventory</h3>
+      <p>Student project for managing products and inventory efficiently.</p>
+      <p><strong>Tech:</strong> SQL, Python</p>
+    
+    </div>
+
+    <div class="project-card">
+        <h3>CNN MNIST Digit Recognition</h3>
+        <p>Implemented a Convolutional Neural Network (LeNet-5) to classify handwritten digits from the MNIST dataset. Tuned hyperparameters, compared model configurations, and evaluated test accuracy.</p>
+        <p><strong>Tech:</strong> Python, TensorFlow / PyTorch</p>
+        
+    </div>
+
+      <div class="project-card">
+        <h3>Advanced PageRank Algorithm</h3>
+        <p>Implemented PageRank with convergence detection, dangling node handling, and iterative computation for ranking web pages effectively.</p>
+        <p><strong>Tech:</strong> Python, Graph Algorithms</p>
+    </div>
+
+    
+
+    
+    
+
+
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:ridafatimahrana@gmail.com">ridafatimahrana@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/ridafatimahh" target="_blank">github.com/ridafatimahh</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Rida Rana</p>
+</footer>
+
+<script>
+  // Scroll animations
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) entry.target.classList.add('active');
+    });
+  }, { threshold: 0.2 });
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
